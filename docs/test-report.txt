@@ -1,0 +1,20 @@
+Incubyte Event Ticket Booking System — Backend Test Report
+Date: 2026-12-13
+Command: cd backend && pytest -q
+Result: 14 passed, 0 failed
+
+Coverage areas:
+- Registration, duplicate email, and invalid login
+- Admin authorization and unique event codes on create/update
+- Booking price snapshot and inventory decrement
+- Inventory restoration and repeated-cancellation prevention
+- Invalid ticket counts and insufficient inventory
+- Booking ownership enforcement
+- Search filters
+- Authentication requirement
+- Admin seat replenishment
+- Protection of events with booking history
+- Past-event booking and cancellation restrictions
+- UTC timestamp serialization
+
+The machine-readable JUnit report is in test-results.xml. These are backend API tests; a browser-level frontend test suite and production-database concurrency test are not included.
